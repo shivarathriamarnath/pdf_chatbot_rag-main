@@ -1,0 +1,19 @@
+# Virtual environments (this is what made the upload huge: ~27,000 files / 550 MB)
+venv/
+.venv/
+env/
+
+# Secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
